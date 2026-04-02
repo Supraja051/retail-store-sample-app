@@ -9,7 +9,7 @@
 ![Dynamic JSON Badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%LondheShubham153%2Fretail-store-sample-app%2Frefs%2Fheads%2Fmain%2F.release-please-manifest.json&query=%24%5B%22.%22%5D&label=release)
 
 <strong>
-<h2>AWS Containers Retail Sample - GitOps Edition</h2>
+<h2>AWS Containers Retail Sample -  GitOps Edition</h2>
 </strong>
 
 **Modern microservices architecture deployed on AWS EKS using GitOps principles with automated CI/CD pipeline**
